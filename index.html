@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karine Bergmann | Links</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  /* Prefixo kb- para não conflitar com o Elementor */
+  .kb-page{
+    --kb-bg:#0B0506;
+    --kb-card:#FFFFFF;
+    --kb-marsala:#7B2D3A;
+    --kb-marsala-d:#5E1F2A;
+    --kb-text:#2E1C1F;
+    --kb-muted:#8A7873;
+    --kb-line:#E7DDD3;
+    font-family:'Inter',sans-serif;
+    color:var(--kb-text);
+    background:var(--kb-bg);
+  }
+  .kb-page *{box-sizing:border-box;margin:0;padding:0}
+
+  /* ===== WIDGET 1: HERO ===== */
+  .kb-hero{
+    position:relative;
+    min-height:88vh;
+    display:flex;align-items:flex-end;justify-content:center;
+    text-align:center;
+    padding:48px 24px 56px;
+    background:#0B0506 url('hero.jpg') center top/cover no-repeat;
+    overflow:hidden;
+  }
+  /* degradê escuro: texto legível e transição suave para a próxima seção */
+  .kb-hero::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(11,5,6,0) 45%, rgba(11,5,6,.78) 75%, #0B0506 100%);
+  }
+  .kb-hero-content{position:relative;z-index:1;max-width:520px}
+  .kb-hello{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#D9A3A8;font-weight:700;margin-bottom:10px}
+  .kb-name{font-family:'Inter',sans-serif;font-weight:600;font-size:48px;line-height:1.02;letter-spacing:-.03em;color:#F6F1EA;margin-bottom:14px}
+  .kb-sub{font-size:15.5px;line-height:1.6;color:rgba(246,241,234,.72)}
+  .kb-sub em{font-family:'Inter',sans-serif;font-size:15.5px;color:#E8BFC3;font-style:normal;font-weight:500}
+  @media (min-width:900px){.kb-hero{background-position:center 20%}}
+
+  /* ===== WIDGET 2: MARCAS (2 linhas em movimento, fundo branco) ===== */
+  .kb-brands{background:#FFFFFF;padding:48px 0 44px;text-align:center;border-top:1px solid var(--kb-line);border-bottom:1px solid var(--kb-line)}
+  .kb-eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--kb-muted);font-weight:600}
+  .kb-title{font-family:'Inter',sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em;color:var(--kb-text);margin:6px 0 28px}
+  .kb-title em{color:var(--kb-marsala);font-style:normal}
+  .kb-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .kb-marquee + .kb-marquee{margin-top:14px}
+  .kb-track{display:flex;gap:14px;width:max-content;animation:kbScroll 40s linear infinite;will-change:transform}
+  .kb-marquee.rev .kb-track{animation-direction:reverse}
+  .kb-logo{flex:0 0 auto;width:136px;height:100px;border-radius:14px;background-color:#fff;background-image:url('marcas.jpg');background-size:565.6px 800px;background-repeat:no-repeat}
+  @keyframes kbScroll{to{transform:translateX(-50%)}}
+
+  /* ===== WIDGET 3: BOTÕES ===== */
+  .kb-links{padding:44px 18px 56px}
+  .kb-list{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+  .kb-btn{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:20px 22px;border-radius:16px;text-decoration:none;
+    font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    transition:transform .3s ease, box-shadow .3s ease, background .3s ease, border-color .3s;
+  }
+  .kb-btn small{display:block;font-size:12px;font-weight:500;letter-spacing:.02em;text-transform:none;margin-top:4px;opacity:.75}
+  .kb-primary{background:var(--kb-marsala);color:#F6F1EA}
+  .kb-primary:hover{background:var(--kb-marsala-d)}
+  .kb-ghost{background:var(--kb-card);color:var(--kb-text);border:1px solid var(--kb-line)}
+  .kb-ghost:hover{border-color:var(--kb-marsala)}
+  .kb-btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(94,31,42,.14)}
+  .kb-arrow{font-size:18px;transition:transform .3s ease}
+  .kb-ghost .kb-arrow{color:var(--kb-marsala)}
+  .kb-btn:hover .kb-arrow{transform:translateX(4px)}
+
+  .kb-feature{display:block;border-radius:20px;overflow:hidden;text-decoration:none;background:#1a1012;border:1px solid rgba(255,255,255,.08);color:#F6F1EA;transition:transform .3s ease, box-shadow .3s ease}
+  .kb-feature:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(94,31,42,.22)}
+  .kb-feature-img{display:block;aspect-ratio:4/3;background:#E7DDD3;overflow:hidden}
+  .kb-feature-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .kb-feature:hover .kb-feature-img img{transform:scale(1.04)}
+  .kb-feature .kb-btn{border-radius:0;background:transparent}
+  .kb-feature .kb-btn:hover{transform:none;box-shadow:none}
+  .kb-green{background:linear-gradient(135deg,#3BE07A 0%,#25D366 45%,#128C7E 100%);color:#fff;justify-content:center;gap:10px;border:1.5px solid rgba(255,255,255,.55);box-shadow:0 0 0 2px #25D366, 0 10px 24px rgba(18,140,126,.28)}
+  .kb-green:hover{background:linear-gradient(135deg,#25D366 0%,#128C7E 100%)}
+  .kb-green svg{width:20px;height:20px;fill:#fff}
+
+  /* FOOTER */
+  .kb-foot{border-top:1px solid rgba(246,241,234,.12);padding:26px 24px 30px;font-size:13px;color:rgba(246,241,234,.6)}
+  .kb-foot-in{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+  .kb-foot strong{color:#F6F1EA;font-weight:600}
+  .kb-foot a{color:#F6F1EA;text-decoration:none;font-weight:700}
+  .kb-foot a:hover{color:#E8BFC3}
+  @media (max-width:600px){.kb-foot-in{flex-direction:column;text-align:center}.kb-foot{font-size:12px}}
+
+  /* MOBILE */
+  @media (max-width:480px){
+    .kb-hero{min-height:84vh;padding:40px 20px 40px;background-size:auto 70vh;background-position:center top}
+    .kb-name{font-size:40px}
+    .kb-title{font-size:27px}
+    .kb-btn{padding:18px 18px;font-size:13px}
+  }
+  @media (hover:none){.kb-btn:hover{transform:none;box-shadow:none}}
+</style>
+</head>
+<body style="margin:0">
+<div class="kb-page">
+
+  <!-- ===== WIDGET 1: HERO ===== -->
+  <section class="kb-hero">
+    <div class="kb-hero-content">
+      <p class="kb-hello">Prazer,</p>
+      <h1 class="kb-name">Karine Bergmann</h1>
+      <p class="kb-sub">Palestrante · <em>conteúdo com propósito</em></p>
+    </div>
+  </section>
+
+  <!-- ===== WIDGET 2: MARCAS ===== -->
+  <section class="kb-brands">
+    <p class="kb-eyebrow">Autoridade</p>
+    <h2 class="kb-title">Marcas que já <em>confiaram</em> no meu trabalho</h2>
+    <div class="kb-marquee"><div class="kb-track" id="kbRow1"></div></div>
+    <div class="kb-marquee rev"><div class="kb-track" id="kbRow2"></div></div>
+  </section>
+
+  <!-- ===== WIDGET 3: BOTÕES ===== -->
+  <section class="kb-links">
+    <nav class="kb-list">
+      <a class="kb-feature kb-wa" target="_blank" rel="noopener" data-msg="Olá, Karine! Gostaria de convidar você para uma palestra.">
+        <span class="kb-feature-img"><img src="palestras.jpg" alt="Convite para palestras: leve meu trabalho e conhecimento para o seu evento"></span>
+      </a>
+      <a class="kb-feature kb-wa" target="_blank" rel="noopener" data-msg="Olá, Karine! Tenho uma dúvida.">
+        <span class="kb-feature-img"><img src="contato.jpg" alt="Contato e dúvidas: fale comigo"></span>
+      </a>
+    </nav>
+  </section>
+
+  <footer class="kb-foot">
+    <div class="kb-foot-in">
+      <span>© 2027 <strong>Karine Bergmann</strong></span>
+      <span>Desenvolvido por <a href="https://www.instagram.com/mateusferrazm/" target="_blank" rel="noopener">FRZ company</a></span>
+    </div>
+  </footer>
+
+</div>
+<script>
+(function(){
+  // WhatsApp com mensagem: preencha o número com DDI (ex.: "5551999999999") para garantir o texto.
+  var NUMERO = "";
+  document.querySelectorAll('.kb-wa').forEach(function(a){
+    var t = encodeURIComponent(a.dataset.msg);
+    a.href = NUMERO ? "https://wa.me/"+NUMERO+"?text="+t
+      : "https://api.whatsapp.com/message/XO6WLRAWLXP3O1?autoload=1&app_absent=0&text="+t;
+  });
+
+  // Marcas: recortes da imagem marcas.jpg (1414x2000), grade 4 colunas
+  var cx=[207,541,873,1205], cy=[258,517,780,1040,1302,1563,1822], k=0.4, logos=[];
+  cy.forEach(function(y,r){ cx.forEach(function(x,c){ if(r<6 || c===0) logos.push([x,y]); }); });
+  function fill(id, list){
+    var el=document.getElementById(id), html='';
+    list.concat(list).forEach(function(p){
+      html+='<span class="kb-logo" style="background-position:'+(-(p[0]-170)*k)+'px '+(-(p[1]-125)*k)+'px"></span>';
+    });
+    el.innerHTML=html;
+  }
+  fill('kbRow1', logos.slice(0,13));
+  fill('kbRow2', logos.slice(13));
+})();
+</script>
+</body>
+</html>
